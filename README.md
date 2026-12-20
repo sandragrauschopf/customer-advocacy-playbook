@@ -13,7 +13,7 @@ One of the things I love about customer advocacy is hearing what customers have 
 Use this playbook to establish a program from scratch, or turn occasional stories and requests into a consistent, measurable practice. It covers discovery, content production, customer speakers, references, reviews, distribution, and stewardship.
 
 - [Reusable templates](templates.md): nomination, story brief, interview, approvals, amplification, and advocate tracking.
-- [Measurement framework](measurement.md): scorecard, attribution rules, and review cadence.
+- [Measurement framework](measurement.md): business impact, content performance, customer relationships, and a sample scorecard.
 
 ## 1. Principles that guide every decision
 
@@ -114,16 +114,18 @@ Tag approved assets by industry, company size, role, use case, product, buyer qu
 
 **Ongoing relationship:** Thank participants, share the finished work and any impact they may appropriately see, invite feedback, and offer meaningful opportunities without assuming they want more requests. Let advocates pause or withdraw from future asks.
 
-## 11. Measure impact, learn, and maintain
+## 11. Measure impact and keep improving
 
-Track operational health (nominations, active advocates, approval cycle time, assets and outputs), customer experience (participation, refusals, response burden), asset use (views, sales shares, reference requests), and business outcomes (influenced pipeline, win rate, cycle time, expansion and retention). Separate new-business and existing-customer cohorts, report time windows and sample sizes, and avoid treating association as causation.
+Look at the impact of your advocacy program from both sides. Are your customer stories helping prospects find the answers they need and giving Sales the evidence to address objections? Are they reaching the right people through search, AI-generated answers, social media and other channels? And are the customers who share their stories getting value from the experience?
 
-See the [measurement framework](measurement.md) for definitions and a fictional example. Review program activity monthly; discuss evidence gaps with Sales and CS quarterly. Refresh aging claims and assets, or retire them when they are outdated, no longer authorized, or no longer representative. Follow up with customers whose stories have evolved.
+Track influenced pipeline and revenue, win rate, ACV, sales cycle, renewal and expansion where the data is available. Look at how Sales uses customer stories, which topics resonate with prospects, and where you still have gaps in social proof. Make time to talk with advocates and find out how they feel about their experience.
+
+Use what you learn to choose the next stories, improve distribution and strengthen customer relationships. Keep existing stories up to date and follow up when customers have new achievements to share. See the [measurement framework](measurement.md) for a practical approach to reporting and a sample scorecard.
 
 ## 12. A practical first 90 days
 
 - **Days 1–30:** Inventory existing evidence and permissions. Interview internal teams and customers, define priority gaps and program guardrails, and build a nomination pipeline.
 - **Days 31–60:** Pilot two or three high-value opportunities, test the briefing and approval workflow, organize the proof repository, and establish baseline reporting.
-- **Days 61–90:** Publish approved assets, repurpose them thoughtfully, establish speaker and reference intake, review results and advocate burden, and agree on a sustainable cadence for the next quarter.
+- **Days 61–90:** Publish approved assets, repurpose them thoughtfully, establish speaker and reference intake, review results and customer feedback, and agree on a sustainable cadence for the next quarter.
 
 The success of a customer advocacy program isn't measured by how many stories you publish, but by the value those stories create. Do they provide credible social proof that helps prospects make confident, informed decisions? Do they celebrate your customers' achievements and strengthen your relationships with them? A great advocacy program does both.

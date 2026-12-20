@@ -126,4 +126,4 @@ See the [measurement framework](measurement.md) for definitions and a fictional 
 - **Days 31–60:** Pilot two or three high-value opportunities, test the briefing and approval workflow, organize the proof repository, and establish baseline reporting.
 - **Days 61–90:** Publish approved assets, repurpose them thoughtfully, establish speaker and reference intake, review results and advocate burden, and agree on a sustainable cadence for the next quarter.
 
-The measure of success is not how many times a customer can be asked for a favor. It is whether the relationship is stronger, their success is accurately represented, and useful evidence reaches the people who need it.
+The success of a customer advocacy program isn't measured by how many stories you publish, but by the value those stories create. Do they provide credible social proof that helps prospects make confident, informed decisions? Do they celebrate your customers' achievements and strengthen your relationships with them? A great advocacy program does both.

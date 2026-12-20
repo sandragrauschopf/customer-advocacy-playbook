@@ -4,11 +4,11 @@
 
 By [Sandra Grauschopf](https://sandra-grauschopf.webflow.io/) · Customer marketing, advocacy, and technical storytelling
 
-> Working draft. The human-authorship standard below applies to all published customer-facing advocacy content. This playbook contains no confidential customer or company information.
+> Working draft. This playbook contains no confidential customer or company information.
 
 ## Start here
 
-A healthy advocacy program starts with the customer's success, not the company's need for a testimonial. The goal is to create opportunities for customers to share what they are proud of, while building credible evidence that helps other people make informed decisions.
+One of the things I love about customer advocacy is hearing what customers have accomplished, what they've learned along the way, and what they're proud of. A good advocacy program gives them a chance to share those experiences while helping other customers and prospects understand what's possible.
 
 Use this playbook to establish a program from scratch, or turn occasional stories and requests into a consistent, measurable practice. It covers discovery, content production, customer speakers, references, reviews, distribution, and stewardship.
 
@@ -18,7 +18,7 @@ Use this playbook to establish a program from scratch, or turn occasional storie
 ## 1. Principles that guide every decision
 
 1. **The customer is the hero.** The product supports the transformation; it is not the protagonist. Represent the customer's expertise and effort accurately.
-2. **Never publish anything that is not human-written.** Every published customer-facing story, testimonial, caption, script, case study, or advocacy asset must be authored by a human and reviewed by a human editor. AI-generated prose is not publishable, even if it is factually accurate or superficially edited. AI may assist with research, organizing notes, transcript navigation, or administrative work using approved tools and data-handling practices; it must not write the final copy or fabricate, rewrite, or impersonate a customer's voice. Verify every quotation against its source recording or transcript and obtain approval.
+2. **Keep the story human.** AI can be a great help with organizing research and interview notes, but I believe customer-facing content should always be written by a person. Customers are trusting us with their stories, and it's important to get them right.
 3. **Consent is specific and voluntary.** A positive customer relationship does not automatically grant permission to use their name, image, logo, words, or data. No pressure, implicit quid pro quo, or unauthorized reuse.
 4. **Value goes both ways.** Offer customers choices: visibility for their work, a useful recording, peer learning, or recognition on their terms. Respect a decline and avoid making every interaction an ask.
 5. **Evidence beats superlatives.** A specific outcome with context is more persuasive than generic praise. Verify baselines, timeframes, methodology, and the attribution a claim can reasonably support.
@@ -88,7 +88,7 @@ Ask follow-ups for concrete examples and the customer's own words. For technical
 
 For video, use an environment that feels natural to the customer, record clean audio, and capture relevant context or B-roll when permitted. For remote interviews, run a brief technical check and ask the customer to answer in complete thoughts without scripting their voice. Identify usable clips in the actual recording.
 
-A human writer develops the narrative from verified evidence. Lead with the customer's challenge or outcome, establish context, explain the transformation, and finish with lessons the reader can apply. Use accurate quotation, not manufactured testimonials. Editors and subject matter experts check both storytelling and technical detail.
+Build the narrative around what the customer actually told you and the evidence you gathered. Lead with the customer's challenge or outcome, establish context, explain the transformation, and finish with lessons the reader can apply. Check quotes against the interview transcript or recording. Editors and subject matter experts check both storytelling and technical detail.
 
 Create derivatives only when they preserve the original meaning: short videos, quote graphics, blog excerpts, newsletter features, sales-ready snippets, and webinar invitations. Never take a quotation or result out of context to create a stronger claim.
 
@@ -96,7 +96,7 @@ Create derivatives only when they preserve the original meaning: short videos, q
 
 Gather customer and internal approvals in a clear sequence. Document the approved version, claims, quotations, names, logo rights, recordings, channels, any time limits, and authorized derivative uses. Legal, corporate communications, product, or compliance review is included when applicable. Re-review material changes and expanded usage.
 
-Before publishing, verify that the content was human-written, every claim and quote is traceable, all relevant permissions are current, links and accessibility work, and the account owner knows the launch plan. Do not publish while substantive approvals or evidence are missing.
+Before publishing, check that every claim and quote is traceable, all relevant permissions are current, links and accessibility work, and the account owner knows the launch plan. Do not publish while substantive approvals or evidence are missing.
 
 ## 9. Distribute evidence where it helps
 
@@ -124,6 +124,6 @@ See the [measurement framework](measurement.md) for definitions and a fictional 
 
 - **Days 1–30:** Inventory existing evidence and permissions. Interview internal teams and customers, define priority gaps and program guardrails, and build a nomination pipeline.
 - **Days 31–60:** Pilot two or three high-value opportunities, test the briefing and approval workflow, organize the proof repository, and establish baseline reporting.
-- **Days 61–90:** Publish approved human-written assets, repurpose them thoughtfully, establish speaker and reference intake, review results and advocate burden, and agree on a sustainable cadence for the next quarter.
+- **Days 61–90:** Publish approved assets, repurpose them thoughtfully, establish speaker and reference intake, review results and advocate burden, and agree on a sustainable cadence for the next quarter.
 
 The measure of success is not how many times a customer can be asked for a favor. It is whether the relationship is stronger, their success is accurately represented, and useful evidence reaches the people who need it.

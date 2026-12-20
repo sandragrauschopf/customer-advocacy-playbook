@@ -2,7 +2,7 @@
 
 [Back to the playbook](README.md) · [Measurement framework](measurement.md)
 
-These are working-document templates, not ready-to-publish copy. Adapt them to your organization and use secure, approved systems for actual customer information. All customer-facing advocacy content must be human-written and human-reviewed. Do not copy real customer records into a public repository.
+These are working-document templates, not ready-to-publish copy. Adapt them to your organization and use secure, approved systems for actual customer information. Do not copy real customer records into a public repository.
 
 ## 1. Champion nomination and opportunity assessment
 
@@ -47,7 +47,7 @@ Do not treat the proposed angle as a predetermined conclusion. Update it if the 
 
 ## 3. Outreach preparation checklist
 
-Use these prompts to write a personal invitation yourself rather than generating or copying a generic customer message.
+Use these prompts to write a personal invitation that feels right for the customer and your relationship with them.
 
 - [ ] Explain which customer achievement you noticed and why it matters.
 - [ ] Explain the proposed format, expected effort, recording plans, and intended audience.
@@ -88,8 +88,8 @@ Do not invent missing details or polish quotations into something the customer d
 ## 6. Production and approval checklist
 
 - [ ] Recording and usage permission documented; technical and factual claims substantiated.
-- [ ] Human writer authored the story, captions, scripts, and accompanying assets; no AI-generated copy is being published.
-- [ ] Human editor reviewed the narrative, evidence, technical terminology, tone, context, accessibility, and spelling.
+- [ ] The customer-facing copy is human-written and feels true to the customer’s story.
+- [ ] An editor reviewed the narrative, evidence, technical terminology, tone, context, accessibility, and spelling.
 - [ ] Quotes checked against the source, without fabricated or misleading edits; footage and context accurately represented.
 - [ ] Customer reviewed and approved final copy, facts, names, branding, quotations, clips, and specified usage.
 - [ ] Relevant internal reviewers (account owner, brand, technical SME, legal or corporate communications as required) signed off.

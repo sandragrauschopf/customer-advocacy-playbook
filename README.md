@@ -4,7 +4,7 @@
 
 By [Sandra Grauschopf](https://sandra-grauschopf.webflow.io/) · Customer marketing, advocacy, and technical storytelling
 
-> Working draft, developed with AI assistance from my customer advocacy framework. The human-authorship standard below applies to all published customer-facing advocacy content. This playbook contains no confidential customer or company information.
+> Working draft. The human-authorship standard below applies to all published customer-facing advocacy content. This playbook contains no confidential customer or company information.
 
 ## Start here
 
